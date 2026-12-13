@@ -187,5 +187,5 @@ while True:
         break
 
     else:
-        print("Invalid choice! Please select between 1 and 6.")1
+        print("Invalid choice! Please select between 1 and 6.")
         
